@@ -1,0 +1,26 @@
+name,url,why,form,content,language,context
+SWE-bench,https://github.com/swe-bench/SWE-bench,real GitHub issues with fixes for patch reasoning,module/class + scripts,testing/validation + algorithm,Python,framework/application patch
+BugsInPy,https://github.com/reproducing-research-projects/BugsInPy,reproducible Python bugs with tests,module/class + scripts,testing/validation + bug fix,Python,application/framework patch
+PyResBugs,https://github.com/dessertlab/PyResBugs,5007 residual Python bugs paired with fixed versions,module/class + scripts,bug fix + testing,Python,application patch
+HaPy-Bug,https://github.com/ncusi/HaPy-Bug,human annotated Python bug resolution dataset,module/class + scripts,bug fix + documentation,Python,application patch
+FixEval,https://github.com/mahimanzum/FixEval,buggy code submissions and fixes,function/script,algorithm/repair,Python,testing/validation
+GrowingBugRepository,https://github.com/liuhuigmail/GrowingBugRepository,buggy version fixed version patch and tests,module/class + scripts,bug fix + testing,multiple,application patch
+Defects4J,https://github.com/rjust/defects4j,reproducible real Java faults and test infrastructure,module/class + scripts,testing/validation,Java/Bash,application patch
+QuixBugs,https://github.com/jkoppel/QuixBugs,40 Python and Java buggy programs with fixes and tests,function/script,algorithm/repair,Python/Java,testing/validation
+ManySStuBs4J miner,https://github.com/mast-group/mineSStuBs,Java single-statement bug-fix mining,module/scripts,bug fix mining,Java,testing/validation
+repairSStuBs,https://github.com/h4iku/repairSStuBs,code for ManySStuBs4J repair experiments,module/scripts,ML/repair,Python/Java,testing/validation
+GHRB,https://github.com/coinse/GHRB,recent Java bugs with CLI for debugging eval,module/scripts,bug fix + testing,Java,application patch
+security-patches-dataset,https://github.com/tqrg/security-patches-dataset,security and non-security patches dataset,data/scripts,security patch data,multiple,testing/validation
+COSE_patchStudy,https://github.com/WOOSEUNGHOON/COSE_patchStudy,8100 security patches and analysis data,data/scripts,security patch analysis,multiple,testing/validation
+Django,https://github.com/django/django,large Python framework with ORM SQL compiler patches,module/class,SQL/DB logic,Python,framework core patch
+SQLAlchemy,https://github.com/sqlalchemy/sqlalchemy,Python ORM core SQL generation logic,module/class,SQL/DB logic,Python,framework core patch
+pandas,https://github.com/pandas-dev/pandas,data processing library with tests,module/class,data processing,Python,framework core patch
+scikit-learn,https://github.com/scikit-learn/scikit-learn,ML algorithms with tests,module/class,algorithm/ML,Python,framework/library patch
+FastAPI,https://github.com/fastapi/fastapi,Python web framework with tests,module/class,API/backend,Python,framework/application
+Flask,https://github.com/pallets/flask,Python web framework source and tests,module/class,API/backend,Python,framework patch
+pytest,https://github.com/pytest-dev/pytest,testing framework source and tests,module/class,testing/validation,Python,framework core patch
+React,https://github.com/facebook/react,UI framework source and tests,module/class,UI/interface,JavaScript,framework core patch
+Next.js,https://github.com/vercel/next.js,web framework examples and tests,module/scripts,UI/backend,TypeScript,framework/application
+Express,https://github.com/expressjs/express,Node backend framework,module/function,API/backend,JavaScript,framework patch
+Airflow,https://github.com/apache/airflow,workflow system with DAGs tests SQLAlchemy,module/class,data processing/deployment,Python,application/framework
+Kubernetes,https://github.com/kubernetes/kubernetes,large Go infrastructure code and tests,module/class,deployment/environment,Go,framework/core
